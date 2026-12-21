@@ -15,7 +15,7 @@ use Symfony\Component\Yaml\Yaml;
 final class SymfonyScaffold
 {
     private const SYMFONY_DOCKER_REPO = 'https://github.com/dunglas/symfony-docker';
-    public const SYMFONY_DOCKER_REF = '138993880ccc17bc49d8ea74a0d3449c00465128';
+    public const SYMFONY_DOCKER_REF = 'c1673cf33164b537fd775ad12c9e43dba170757a';
     public const DOCKER_FILES = [
         'Dockerfile',
         '.dockerignore',
